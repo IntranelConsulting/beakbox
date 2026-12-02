@@ -1,6 +1,7 @@
-https://shop.mybeakbox.com/ /shop/
+https://shop.mybeakbox.com/*  https://mybeakbox.com/shop/ 301!
 /returns/  https://shop.mybeakbox.com/pages/returns-and-refunds
-https://mybeakbox.com/resources/connecting.pdf  https://mybeakbox.com/resources/troubleshooting_BeakBox_WiFi_connection.pdf
+https://mybeakbox.com/resources/connecting.pdf  https://mybeakbox.com/resources/beakbox-wifi-troubleshooting-flowchart.pdf
+https://mybeakbox.com/resources/troubleshooting_BeakBox_WiFi_connection.pdf  https://mybeakbox.com/resources/beakbox-wifi-troubleshooting-flowchart.pdf
 /warranty/  /policies/
 /terms/  /policies/
 /privacy/  /policies/
